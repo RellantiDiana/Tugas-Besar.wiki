@@ -1,0 +1,17 @@
+NAMA ANGGOTA :
+1. Putri Delfi Istiqomah
+2. Flora Salfa Salsabila
+3. Rellanti Diana
+LINK GITHUB	: https://github.com/galihww/TugasBesar.git
+PROGRES KE	: 3
+TOPIK	: Inherintence dan polymorpisme
+NO	ASPEK PENILAIAN	HASIL
+1.	Konsep inheritance : Sesuai
+2	Methot sesuai dengan rancangan : Sesuai
+3	Penerapan polymorpisme : Sesuai 
+4	Kelas turunan sesuai : Sesuai 
+
+Reviewer
+
+(Nama):Priyo Ari,Mozaze,Alim
+ 
