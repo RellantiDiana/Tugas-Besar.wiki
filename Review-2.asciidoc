@@ -1,0 +1,16 @@
+NAMA ANGGOTA : 
+1. PUTRI DELFI ISTIQOMAH
+2. RELLANTI DIANA KRISTY
+3. FLORA SALFA SALSABILA
+LINK GITHUB	: https://github.com/RellantiDiana/Tugas-Besar.git
+PROGRES KE	: 2
+TOPIK	: Inheritance dan Contructor
+NO	ASPEK PENILAIAN	HASIL
+1.	inheritance	Tidak Sesuai
+2	Contructor	Sesuai
+		
+
+Reviewer
+
+(Mozaze)
+(201410370311137)
