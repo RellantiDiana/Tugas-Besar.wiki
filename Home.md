@@ -5,7 +5,7 @@ NAMA ANGGOTA :
 LINK GITHUB	: -
 PROGRES KE	: 1
 TOPIK	: Class Obyek dan Enkapsulasi
-NOASPEK PENILAIANHASIL
+ASPEK PENILAIAN
 1.Nama class dan obyek sesuai dengan rancangan : Sesuai
 2.Jumlah class dan obyek sesuai dengan rancangan : Sesuai
 3.Method InsertData() berfungsi untuk memasukkan data yang dibutuhkan : Sesuai
